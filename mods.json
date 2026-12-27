@@ -33,6 +33,17 @@
         "en": "SC:R mod clone with two added units. Requires StarCraft: Remastered. Unity-chan: © Unity Technologies Japan/UCL (Unity-chan License 3.0).",
         "ko": "유닛 둘을 추가한 SC:R 모드 복제본. 스타크래프트: 리마스터 설치 필요. 유니티짱: © Unity Technologies Japan/UCL (유니티짱 라이선스 3.0)."
       }
+    },
+    {
+      "name": {
+        "en": "Smogfront",
+        "ko": "스모그프론트"
+      },
+      "repository": "fogofwarlabs/sc4j-smogfront",
+      "description": {
+        "en": "Real-time strategy on a smog-covered planet. Seren, Faber and Caligo.",
+        "ko": "스모그에 덮인 행성의 실시간 전략 게임. 세렌, 파베르, 칼리고."
+      }
     }
   ]
 }
